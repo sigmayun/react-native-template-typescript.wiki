@@ -4,6 +4,7 @@
   - [react-native-simple-store](https://bre.is/7VuyF2G2)
   - [react-native-config-reader](https://bre.is/7J8kjjxJ)
   - [axios](https://bre.is/P2ppusGn)
+    - https://bre.is/zzwtuVWK
 - 杂项
   - [修改 .gitignore](https://bre.is/zR8vxB6E)
   - [设置字体大小不随系统字体大小变化而变化](https://bre.is/6Nx9t7ZP)
