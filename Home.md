@@ -1,18 +1,4 @@
-## 添加脚本
-
-```diff
-"scripts": {
-+  "pod": "cd ios && pod install",
-+  "gradle:clean": "cd android && ./gradlew clean",
-+  "an:release": "yarn gradle:clean && cd android && ./gradlew app:assembleRelease",
-+  "an:installRelease": "yarn gradle:clean && cd android && ./gradlew app:installRelease",
-+  "an:releaseStaging": "yarn gradle:clean && cd android && ./gradlew assembleReleaseStaging",
-+  "an:installReleaseStaging": "yarn gradle:clean && cd android && ./gradlew installReleaseStaging",
-+  "an:genkeypair": "keytool -genkeypair -v -keystore release.keystore -alias my-key-alias -keyalg RSA -keysize 2048 -validity 10000",
-+  "an:key-debug": "keytool -list -v -keystore ./android/app/debug.keystore",
-+  "an:key-release": "keytool -v -list -keystore ./android/app/release.keystore"
-},
-```
+1. [添加脚本](https://github.com/sigmayun/react-native-template-typescript/commit/f802c1fc939367a8337ea8be039aa58c1929c5db)
 
 ## 集成 @sishuguojixuefu/eslint-config
 
