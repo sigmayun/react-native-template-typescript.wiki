@@ -16,25 +16,6 @@
 
 ## 集成 @sishuguojixuefu/eslint-config
 
-```json
-"devDependencies": {
-  "@babel/core": "^7.6.2",
-  "@babel/runtime": "^7.6.2",
-  "@sishuguojixuefu/eslint-config": "^0.7.3",
-  "@types/jest": "^24.0.24",
-  "@types/react-native": "^0.61.15",
-  "@types/react-test-renderer": "16.9.1",
-  "@typescript-eslint/eslint-plugin": "^2.12.0",
-  "@typescript-eslint/parser": "^2.12.0",
-  "babel-jest": "^24.9.0",
-  "eslint": "^6.5.1",
-  "jest": "^24.9.0",
-  "metro-react-native-babel-preset": "^0.56.0",
-  "react-test-renderer": "16.9.0",
--  "prettier": "^1.19.1",
-},
-```
-
 ## 安卓
 
 - [阿里云 Maven 镜像](https://developer.aliyun.com/mirror/maven?spm=a2c6h.13651102.0.0.53322f70JXKPsP)
