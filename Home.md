@@ -1,11 +1,5 @@
 ## 本项目搭建历程
 
-- 推荐的第三方库
-  - [react-native-simple-store](https://bre.is/7VuyF2G2)
-  - [react-native-config-reader](https://bre.is/7J8kjjxJ)
-  - [axios](https://bre.is/P2ppusGn)
-    - https://bre.is/zzwtuVWK
-    - https://bre.is/cPoScqfj
 - 杂项
   - [修改 .gitignore](https://bre.is/zR8vxB6E)
   - [设置字体大小不随系统字体大小变化而变化](https://bre.is/6Nx9t7ZP)
@@ -36,5 +30,20 @@
   - https://bre.is/Q4ByVG3Z
 - 集成 react-navigation
   - https://bre.is/Ltgu7nGa
+- 推荐的第三方库
+  - [react-native-simple-store](https://bre.is/7VuyF2G2)
+  - [react-native-config-reader](https://bre.is/7J8kjjxJ)
+  - [react-native-largelist-v3](https://bre.is/29dodBX4)
+  - react-native-animatable
+  - react-native-device-info
+  - react-native-echarts-wrapper
+  - react-native-image-crop-picker
+  - react-native-image-zoom-viewer
+  - react-native-scrollable-tab-view
+  - react-native-splash-screen
+  - [axios](https://bre.is/P2ppusGn)
+    - https://bre.is/zzwtuVWK
+    - https://bre.is/cPoScqfj
+  - [lodash](https://bre.is/C9MfwbES)
 
 ## use react-native-iconfont-cli instead of react-native-vector-icon
