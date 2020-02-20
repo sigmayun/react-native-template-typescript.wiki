@@ -1,3 +1,5 @@
+## 添加脚本
+
 ## 集成 @sishuguojixuefu/eslint-config
 
 - [@sishuguojixuefu/eslint-config](https://github.com/sishuguojixuefu/eslint-config)
