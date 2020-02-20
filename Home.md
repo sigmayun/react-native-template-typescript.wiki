@@ -1,4 +1,10 @@
-1. [添加脚本](https://github.com/sigmayun/react-native-template-typescript/commit/f802c1fc939367a8337ea8be039aa58c1929c5db)
+- 转为自有项目
+ - https://github.com/sigmayun/react-native-template-typescript/commit/b5135a93483b93e714462b63dfce271519f5b9d8
+ - https://github.com/sigmayun/react-native-template-typescript/commit/ad3af98243fb9a5c784d3b38ed53da7e83abbbc4
+ - https://github.com/sigmayun/react-native-template-typescript/commit/ca0a515b42f29ce2f46fb13432846e2c081f9a3b
+ 
+- 添加脚本
+ - https://github.com/sigmayun/react-native-template-typescript/commit/f802c1fc939367a8337ea8be039aa58c1929c5db
 
 ## 集成 @sishuguojixuefu/eslint-config
 
