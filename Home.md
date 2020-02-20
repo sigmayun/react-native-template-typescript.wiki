@@ -28,6 +28,8 @@
   - https://bre.is/Q4ByVG3Z
 - 集成 react-navigation
   - https://bre.is/Ltgu7nGa
+- 工具
+  - [react-native-iconfont-cli](https://bre.is/jwWy5gKX)
 - 推荐的第三方库
   - @react-native-community/viewpager
   - [axios](https://bre.is/P2ppusGn)
@@ -51,4 +53,3 @@
   - react-navigation-backhandler
   - react-navigation-header-buttons
   - rn-fetch-blob
-## use react-native-iconfont-cli instead of react-native-vector-icon
