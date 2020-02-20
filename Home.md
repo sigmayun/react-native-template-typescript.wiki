@@ -29,19 +29,26 @@
 - 集成 react-navigation
   - https://bre.is/Ltgu7nGa
 - 推荐的第三方库
-  - [react-native-simple-store](https://bre.is/7VuyF2G2)
-  - [react-native-config-reader](https://bre.is/7J8kjjxJ)
-  - [react-native-largelist-v3](https://bre.is/29dodBX4)
-  - react-native-animatable
-  - react-native-device-info
-  - react-native-echarts-wrapper
-  - react-native-image-crop-picker
-  - react-native-image-zoom-viewer
-  - react-native-scrollable-tab-view
-  - react-native-splash-screen
+  - @react-native-community/viewpager
   - [axios](https://bre.is/P2ppusGn)
     - https://bre.is/zzwtuVWK
     - https://bre.is/cPoScqfj
   - [lodash](https://bre.is/C9MfwbES)
-
+  - react-native-animatable
+  - [react-native-config-reader](https://bre.is/7J8kjjxJ)
+  - react-native-device-info
+  - react-native-echarts-wrapper
+  - react-native-image-crop-picker
+  - react-native-image-zoom-viewer
+  - [react-native-largelist-v3](https://bre.is/29dodBX4)
+  - react-native-linear-gradient
+  - react-native-permissions
+  - react-native-scrollable-tab-view
+  - [react-native-simple-store](https://bre.is/7VuyF2G2)
+  - react-native-splash-screen
+  - react-native-svg
+  - react-native-webview
+  - react-navigation-backhandler
+  - react-navigation-header-buttons
+  - rn-fetch-blob
 ## use react-native-iconfont-cli instead of react-native-vector-icon
