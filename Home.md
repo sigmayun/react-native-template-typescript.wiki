@@ -1,71 +1,38 @@
+## 本项目搭建历程
+
+- 推荐的第三方库
+  - [react-native-simple-store](https://bre.is/7VuyF2G2)
+  - [react-native-config-reader](https://bre.is/7J8kjjxJ)
+  - [axios](https://bre.is/P2ppusGn)
+- 杂项
+  - [修改 .gitignore](https://bre.is/zR8vxB6E)
+  - [设置字体大小不随系统字体大小变化而变化](https://bre.is/6Nx9t7ZP)
+  - [屏蔽黄屏警告](https://bre.is/uwLPFDDT)
+  - [自动 remove console 语句](https://bre.is/2CTUZyUj)
 - 转为自有项目
- - https://github.com/sigmayun/react-native-template-typescript/commit/b5135a93483b93e714462b63dfce271519f5b9d8
- - https://github.com/sigmayun/react-native-template-typescript/commit/ad3af98243fb9a5c784d3b38ed53da7e83abbbc4
- - https://github.com/sigmayun/react-native-template-typescript/commit/ca0a515b42f29ce2f46fb13432846e2c081f9a3b
- 
+  - https://bre.is/z38JR2qZ
+  - https://bre.is/pQ9JHcy3
+  - https://bre.is/kBaGqKS2
+  - https://bre.is/CKbBPWjX
 - 添加脚本
- - https://github.com/sigmayun/react-native-template-typescript/commit/f802c1fc939367a8337ea8be039aa58c1929c5db
-
-## 集成 @sishuguojixuefu/eslint-config
-
-## 安卓
-
-- [阿里云 Maven 镜像](https://developer.aliyun.com/mirror/maven?spm=a2c6h.13651102.0.0.53322f70JXKPsP)
-- [Using Hermes](https://reactnative.cn/docs/hermes/)
-- [Enabling Proguard to reduce the size of the APK](https://reactnative.cn/docs/signed-apk-android/#enabling-proguard-to-reduce-the-size-of-the-apk-optional)
-
-## react-native-config-reader
-
-- [Installation](https://github.com/csath/react-native-config-reader)
-- [add react-native-config-reader](http://j.mp/2PN5GNQ)
-
-## mobx
-
-- [安装](https://cn.mobx.js.org/#%E5%AE%89%E8%A3%85)
-- [mobx-react](https://cn.mobx.js.org/refguide/observer-component.html)
-- [启用装饰器语法](https://cn.mobx.js.org/best/decorators.html#%E5%90%AF%E7%94%A8%E8%A3%85%E9%A5%B0%E5%99%A8%E8%AF%AD%E6%B3%95)
-
-## global.d.ts
-
-> 为常用的常量声明类型
-
-## react-navigation
-
-- [getting-started](https://reactnavigation.org/docs/zh-Hans/getting-started.html)
-- [Fix TypeError:undefined is not an object(evaluating `this._call Listeners.bind`)](https://github.com/react-navigation/react-navigation/issues/5825)
-
-## npm scripts
-
-- [add some npm scripts](https://github.com/sishuguojixuefu/eact-native-template-sishu/commit/c04373e654dc36ed24315d4527f54e04368cea30)
-
-## 文字处理
-
-- [设置字体大小不随系统字体大小变化而变化](http://j.mp/2tnmVxF)
-
-## 启动图
-
-- [图标工厂](https://icon.wuruihong.com/)：一键生成所有尺寸的应用图标/启动图
-- [xcode 11 设置启动图片](https://www.jianshu.com/p/903ec089c7f5)
-- [Xcode11 LaunchImage 无法使用的解决方案](https://juejin.im/post/5d8ac5dde51d4578440fe5b9)
-- [Add a splash screen to a React Native app](https://medium.com/@appstud/add-a-splash-screen-to-a-react-native-app-810492e773f9)
-- [配置 ios 启动图](https://github.com/sishuguojixuefu/react-native-template-sishu/commit/02f3b257a9ee5d81a1e603241d05ccf0d7970147)
-- [配置 android 启动图](https://github.com/sishuguojixuefu/react-native-template-sishu/commit/891e1086dfb11a758dc10c73313305400fc92a82)
-
-## react-native-code-push
-
-- [Dynamic Deployment Assignment](https://github.com/microsoft/react-native-code-push#dynamic-deployment-assignment)
-- [React Native 应用部署/热更新-CodePush 最新集成总结(新)](https://github.com/crazycodeboy/RNStudyNotes/tree/master/React%20Native%E5%BA%94%E7%94%A8%E9%83%A8%E7%BD%B2%E3%80%81%E7%83%AD%E6%9B%B4%E6%96%B0-CodePush%E6%9C%80%E6%96%B0%E9%9B%86%E6%88%90%E6%80%BB%E7%BB%93)
-
-## 屏蔽黄屏警告
-
-- [6f09e78](https://github.com/sishuguojixuefu/react-native-template-sishu/commit/6e72714e2568c455e6e193bcb378d770f1993df8)
-
-## console 语句
-
-- [add babel-plugin-transform-remove-console](https://github.com/sishuguojixuefu/react-native-template-sishu/commit/8a691b8aeca2c291848f9ec681962b72b2edd3d5)
-
-## react-native-simple-store
-
-- [add react-native-simple-store](https://github.com/sishuguojixuefu/react-native-template-sishu/commit/ffe895e5cb87246751776076c2025d80e961d957)
+  - https://bre.is/vcatnyQk
+- 集成 `@sishuguojixuefu/eslint-config`
+  - https://bre.is/fnsWoGQY
+- 配置安卓阿里云镜像
+  - https://bre.is/ghCpy3kx
+  - [阿里云 Maven 镜像](https://developer.aliyun.com/mirror/maven?spm=a2c6h.13651102.0.0.53322f70JXKPsP)
+- 打包优化
+  - https://bre.is/hm7ckSJc
+  - https://bre.is/XVqb52rk
+  - [Enabling Proguard to reduce the size of the APK](https://reactnative.cn/docs/signed-apk-android/#enabling-proguard-to-reduce-the-size-of-the-apk-optional)
+- 引入mobx
+  - https://bre.is/9DhTbqQb
+- 扩展TypeScript支持
+  - https://bre.is/VZvnm9XK
+  - https://bre.is/aedaFBXP
+  - https://bre.is/VAgJf3dq
+  - https://bre.is/Q4ByVG3Z
+- 集成 react-navigation
+  - https://bre.is/Ltgu7nGa
 
 ## use react-native-iconfont-cli instead of react-native-vector-icon
