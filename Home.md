@@ -1,15 +1,15 @@
 ## 本项目搭建历程
 
-- 杂项
-  - [修改 .gitignore](https://bre.is/zR8vxB6E)
-  - [设置字体大小不随系统字体大小变化而变化](https://bre.is/6Nx9t7ZP)
-  - [屏蔽黄屏警告](https://bre.is/uwLPFDDT)
-  - [自动 remove console 语句](https://bre.is/2CTUZyUj)
 - 转为自有项目
   - https://bre.is/z38JR2qZ
   - https://bre.is/pQ9JHcy3
   - https://bre.is/kBaGqKS2
   - https://bre.is/CKbBPWjX
+- 杂项
+  - [修改 .gitignore](https://bre.is/zR8vxB6E)
+  - [设置字体大小不随系统字体大小变化而变化](https://bre.is/6Nx9t7ZP)
+  - [屏蔽黄屏警告](https://bre.is/uwLPFDDT)
+  - [自动 remove console 语句](https://bre.is/2CTUZyUj)
 - 添加脚本
   - https://bre.is/vcatnyQk
 - 集成 `@sishuguojixuefu/eslint-config`
