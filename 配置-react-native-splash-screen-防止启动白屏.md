@@ -1,0 +1,1 @@
+配置 react-native-splash-screen 防止启动白屏
