@@ -1,1 +1,1 @@
-## 本项目搭建历程
+## [本项目搭建历程](https://github.com/sigmayun/react-native-template-typescript/wiki/%E6%9C%AC%E9%A1%B9%E7%9B%AE%E6%90%AD%E5%BB%BA%E5%8E%86%E7%A8%8B)
