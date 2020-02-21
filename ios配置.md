@@ -1,7 +1,5 @@
 ## 配置应用名
 
-![](./img/ios/02@2x.jpg)
-
 1. 选中工程名称
 2. 找到右侧菜单 `Info` 选项
 3. 添加 `Bundle display name` 并把 `value` 设置成 "应用名称"
