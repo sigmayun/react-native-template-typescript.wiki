@@ -47,3 +47,27 @@ public class MainActivity extends ReactActivity {
 
 @end
 ```
+
+## 隐藏启动图
+
+### 类组件
+
+```js
+import SplashScreen from 'react-native-splash-screen'
+
+export default class WelcomePage extends Component {
+    componentDidMount() {
+        SplashScreen.hide();
+    }
+}
+```
+
+### 函数组件
+
+```js
+const App = () => {
+  React.useEffect(() => {
+    SplashScreen.hide()
+  }, [])
+  return (...)
+```
