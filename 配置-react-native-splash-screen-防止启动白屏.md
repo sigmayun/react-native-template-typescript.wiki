@@ -1,6 +1,14 @@
 ## Android
 
-1、更新你的 `MainActivity.java` 文件如下：
+1、Customize your launch screen by creating a `launch_screen.png` file and placing it in an appropriate `mipmap-` folder. Android automatically scales drawable, so you do not necessarily need to provide images for all phone densities. You can create splash screens in the following folders:
+
+- mipmap-mdpi
+- mipmap-hdpi
+- mipmap-xhdpi
+- mipmap-xxhdpi
+- mipmap-xxxhdpi
+
+2、更新你的 `MainActivity.java` 文件如下：
 
 ```java
 import android.os.Bundle;
@@ -39,6 +47,15 @@ public class MainActivity extends ReactActivity {
         <!--设置透明背景-->
         + <item name="android:windowIsTranslucent">true</item>
     </style>
+</resources>
+```
+
+4、Add a color called `primary_dark` in `app/src/main/res/values/colors.xml`
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary_dark">#000000</color>
 </resources>
 ```
 
