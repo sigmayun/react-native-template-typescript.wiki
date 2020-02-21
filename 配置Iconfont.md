@@ -1,0 +1,1 @@
+打开根目录 `iconfont.json` 文件，修改 `symbol_url` 链接，然后执行 `yarn icon` 重新生成图标即可。
