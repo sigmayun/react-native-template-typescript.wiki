@@ -1,6 +1,6 @@
 ## Android
 
-更新你的 `MainActivity.java` 文件如下：
+1、更新你的 `MainActivity.java` 文件如下：
 
 ```java
 import android.os.Bundle;
@@ -14,6 +14,17 @@ public class MainActivity extends ReactActivity {
   }
   // ...other code
 }
+```
+
+2、创建一个名为 launch_screen.xml 的布局文件来自定义你的启动屏幕。
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <ImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@mipmap/launch_screen" android:scaleType="centerCrop" />
+</RelativeLayout>
 ```
 
 ## iOS
