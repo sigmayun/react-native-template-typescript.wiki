@@ -27,6 +27,21 @@ public class MainActivity extends ReactActivity {
 </RelativeLayout>
 ```
 
+3、你也可以启用app主题透明选项来解决在APP启动时因主题原因导致的短暂白屏的问题,具体步骤如下:
+
+打开 `android/app/src/main/res/values/styles.xml` 文件,添加 `<item name="android:windowIsTranslucent">true</item>`,如下 :
+
+```xml
+<resources>
+    <!-- Base application theme. -->
+    <style name="AppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Customize your theme here. -->
+        <!--设置透明背景-->
+        + <item name="android:windowIsTranslucent">true</item>
+    </style>
+</resources>
+```
+
 ## iOS
 
 更新你的AppDelegate.m 文件如下：
