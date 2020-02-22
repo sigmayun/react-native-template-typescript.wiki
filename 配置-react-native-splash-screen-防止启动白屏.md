@@ -35,7 +35,7 @@
 
 ![](https://i.loli.net/2019/09/16/bBO1u4PAaWLdMqV.png)
 
-4、你在 `buildSetting` 中搜索 `launch`,可看到 `Asset Catalog Launch Image Set Name` 你只要把对应的`LaunchImage` 名称设置上去就好了:
+4、你在 `Build Settings` 中搜索 `Asset Catalog Launch Image Set Name` 你只要把对应的`LaunchImage` 名称设置上去就好了:
 
 ![image.png](https://i.loli.net/2020/02/21/dXqnrGc2sWK4aVP.png)
 
