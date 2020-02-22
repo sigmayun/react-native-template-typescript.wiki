@@ -10,21 +10,7 @@
 
 2、打开 `launch_screen.xml` 的注释
 
-3、更新你的 `MainActivity.java` 文件如下：
-
-```java
-import android.os.Bundle;
-import org.devio.rn.splashscreen.SplashScreen;
-
-public class MainActivity extends ReactActivity {
-   @Override
-   protected void onCreate(Bundle savedInstanceState) {
-     SplashScreen.show(this, true);  // 添加这一句
-     super.onCreate(savedInstanceState);
-  }
-  // ...other code
-}
-```
+3、更新你的 `MainActivity.java`，把 `// SplashScreen.show(this, true);` 的注释打开
 
 ## iOS
 
