@@ -8,7 +8,7 @@
 - mipmap-xxhdpi
 - mipmap-xxxhdpi
 
-2、打开 `launch_screen.xml` 的注释
+2、把 `launch_screen.xml` 中 `ImageView` 的注释打开
 
 3、更新你的 `MainActivity.java`，把 `// SplashScreen.show(this, true);` 的注释打开
 
