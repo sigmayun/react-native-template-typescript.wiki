@@ -43,7 +43,7 @@
 
 ![image.png](https://i.loli.net/2020/02/21/oyFKjUY1RZwtf45.png)
 
-6、最后别忘了把 `Info.list` 的 `UILaunchStoryboardName` 删除:
+6、请确保把 `Info.list` 的 `UILaunchStoryboardName` 已删除:
 
 ```xml
 <key>UILaunchStoryboardName</key>
