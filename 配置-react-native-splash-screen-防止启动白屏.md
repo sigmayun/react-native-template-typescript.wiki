@@ -8,7 +8,9 @@
 - mipmap-xxhdpi
 - mipmap-xxxhdpi
 
-2、更新你的 `MainActivity.java` 文件如下：
+2、打开 `launch_screen.xml` 的注释
+
+3、更新你的 `MainActivity.java` 文件如下：
 
 ```java
 import android.os.Bundle;
