@@ -7,6 +7,7 @@
 
 ## 配置图标
 
-把准备好的图标拖到图中箭头指向的位置：
+1、使用[图标工厂](https://icon.wuruihong.com/)、[react-native-svg-app-icon](https://www.npmjs.com/package/react-native-svg-app-icon) 或者让设计师给图片
+2、把准备好的图标拖到图中箭头指向的位置：
 
 ![image.png](https://i.loli.net/2020/02/21/Sy3OjWBKbMdYgoH.png)
